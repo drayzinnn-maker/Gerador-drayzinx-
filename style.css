@@ -1,0 +1,20 @@
+body {
+    background: #000;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    background: purple;
+    border: none;
+    color: white;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+}
